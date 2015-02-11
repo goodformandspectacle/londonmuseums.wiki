@@ -6,7 +6,8 @@ Overpass Query
 The [Overpass Turbo](http://overpass-turbo.eu/) wizard can be used to
 find 'tourism=museum in "Greater London"'. The resulting query can be
 modified slightly yield center points, and to output "raw" OSM XML.
-See `overpass_center_query.txt`.
+See `overpass_center_query.txt`. In Overpass Turbo: `Export > raw data`
+to get OSM XML.
 
 
 Extract Ways
